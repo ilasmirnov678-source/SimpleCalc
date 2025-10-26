@@ -10,7 +10,7 @@ namespace Calc
     {
         static void Main(string[] args)
         {
-            double a, b, add, sub, sin1, sin2, cos;
+            double a, b, add, sub, mul, sin1, sin2, cos;
             Console.WriteLine("Введите первое число: ");
             a = double.Parse(Console.ReadLine());
             Console.WriteLine("Введите второе число: ");
@@ -19,6 +19,8 @@ namespace Calc
             Console.WriteLine($"Сумма = {add}");
             sub = a - b;
             Console.WriteLine($"Разность = {sub}");
+            mul = a * b;
+            Console.WriteLine($"Умножение = {mul}");
             sin1 = Math.Sin(a);
             Console.WriteLine($"Синус первого числа = {sin1}");
             sin2 = Math.Sin(b);
